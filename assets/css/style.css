@@ -1,0 +1,105 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f4f6f9;
+    padding: 30px;
+}
+
+/* TITRES */
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* FORMULAIRE */
+form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* INPUT & SELECT */
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-width: 150px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* BOUTON */
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ENTETE */
+th {
+    background: #007bff;
+    color: white;
+    padding: 12px;
+}
+
+/* CELLULES */
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* LIGNES */
+tr:hover {
+    background: #f1f1f1;
+}
+
+/* ACTIONS */
+a {
+    text-decoration: none;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+/* BOUTONS ACTION */
+a[href*="update"] {
+    color: #28a745;
+}
+
+a[href*="delete"] {
+    color: #dc3545;
+}
